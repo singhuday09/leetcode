@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/singhuday09/leetcode/tree/master/0066-plus-one) |
 | [0130-surrounded-regions](https://github.com/singhuday09/leetcode/tree/master/0130-surrounded-regions) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/singhuday09/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0494-target-sum](https://github.com/singhuday09/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/singhuday09/leetcode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/singhuday09/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/singhuday09/leetcode/tree/master/0542-01-matrix) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/singhuday09/leetcode/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/singhuday09/leetcode/tree/master/0062-unique-paths) |
+| [0494-target-sum](https://github.com/singhuday09/leetcode/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/singhuday09/leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/singhuday09/leetcode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/singhuday09/leetcode/tree/master/0542-01-matrix) |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0494-target-sum](https://github.com/singhuday09/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/singhuday09/leetcode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -271,4 +274,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/singhuday09/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/singhuday09/leetcode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/singhuday09/leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
