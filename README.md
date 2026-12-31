@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/singhuday09/leetcode/tree/master/0841-keys-and-rooms) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/singhuday09/leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/singhuday09/leetcode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [1791-find-center-of-star-graph](https://github.com/singhuday09/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/singhuday09/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhuday09/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Matrix
